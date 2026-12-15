@@ -13,7 +13,7 @@ dynamical system.
 
 ## Interactive demonstration
 
-[Launch the interactive white-noise brain-connectivity demo](https://yaohuiding1.github.io/REPOSITORY/Brain-Connectivity-Demo-White-Noise.html)
+[Launch the interactive white-noise brain-connectivity demo](https://yaohuiding1.github.io/corr_causation/Brain-Connectivity-Demo-White-Noise.html)
 
 
 <img src="figures/fig1_topologies.png" alt="Figure 1: Nine network topologies analyzed in this paper." width="80%">
