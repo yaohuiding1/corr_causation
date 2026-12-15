@@ -11,6 +11,10 @@ nine network topologies (one dyadic, eight triadic) to illustrate the analytic
 relationship between correlation and causation for this widely used class of
 dynamical system.
 
+## Interactive demonstration
+
+[Launch the interactive white-noise brain-connectivity demo](https://yaohuiding1.github.io/REPOSITORY/Brain-Connectivity-Demo-White-Noise.html)
+
 
 <img src="figures/fig1_topologies.png" alt="Figure 1: Nine network topologies analyzed in this paper." width="80%">
 
